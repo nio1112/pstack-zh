@@ -1,10 +1,9 @@
 # pstack 中文版
 
-这是 [Lauren Tan / poteto 的 pstack](https://github.com/cursor/plugins/tree/main/pstack) 的简体中文复刻，基于上游 0.15.51。保留原项目 [MIT 许可证](LICENSE)、作者署名、插件与技能名称和可执行脚本逻辑。此仓库为非官方中文版本。
+这是 [Lauren Tan / poteto 的 pstack](https://github.com/cursor/plugins/tree/main/pstack) 0.15.51 的简体中文复刻。保留 63 个技能名称、脚本逻辑、上游署名和 [MIT 许可证](LICENSE)。这是非官方中文版本。
 
-- **浏览源码**：本仓库包含技能、插件清单、代码、脚本、测试、锁文件和资源。
-- **完整运行包**：在 [首个中文版本](../../releases/tag/v0.15.51-zh.1) 下载 `pstack-zh-v0.15.51-zh.1-offline.zip`。它额外带有安装好的 JS 依赖及 Lean 4.34.1 Linux x64 压缩包。GitHub 自动生成的 Source code ZIP 不包含这些大文件。
-- **运行与验证**：看 [中文运行指南](vendor/README.zh-CN.md)。Node、Bun、Java、WSL 等宿主前置条件仍按对应功能要求准备。
+- **下载**：[发布页](https://github.com/nio1112/pstack-zh/releases/latest)提供轻量安装包。代码、脚本、资源、测试和依赖锁文件一并保留，不包含预装依赖或工具链。
+- **按需安装**：只在使用对应技能时安装 Bun、Node、TLC 或 Lean，见 [中文运行指南](vendor/README.zh-CN.md)。
 
 以下为上游 README 的中文译文，由原作者第一人称叙述。
 
