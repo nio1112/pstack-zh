@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+*.log
+/vendor/lean/lean-4.34.1-linux.zip
